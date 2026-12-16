@@ -1,5 +1,6 @@
 name: First Workflow
 on: workflow_dispatch
+
 jobs:
   first-job:
     runs-on: windows-latest
@@ -7,9 +8,8 @@ jobs:
       - name: Hello GitHub Actions
         run: echo "Hello, this is the first workflow in GitHub Actions"
 
-       - name: Hello GitHub 2nd Actions Name
+      - name: Hello GitHub 2nd Actions Name
         run: echo "Hello, this is the 2nd workflow in GitHub Actions"
-
 
   2nd-job:
     runs-on: windows-latest
@@ -17,16 +17,14 @@ jobs:
       - name: Hello MAnik Actions
         run: echo "MAnik, this is the first workflow in GitHub Actions"
 
-       - name: Hello MAnik 2nd Actions Name
+      - name: Hello MAnik 2nd Actions Name
         run: echo "MAnik, this is the 2nd workflow in GitHub Actions"
 
-
-    Vartika-job:
+  Vartika-job:
     runs-on: windows-latest
     steps:
       - name: Hello GitHub Actions
         run: echo "Vartika, this is the first workflow in GitHub Actions"
 
-       - name: Hello Vartika 2nd Actions Name
+      - name: Hello Vartika 2nd Actions Name
         run: echo "Vartika, this is the 2nd workflow in GitHub Actions"
-  
